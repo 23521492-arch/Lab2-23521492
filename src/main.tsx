@@ -1,0 +1,10 @@
+// src/main.tsx
+/** @jsx createElement */
+import { createElement, mount } from './jsx-runtime';
+import { App } from './app'; 
+
+const root = document.getElementById('root') || document.getElementById('app'); 
+
+if (root) {
+    mount(<App />, root as HTMLElement);
+}
